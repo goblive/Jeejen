@@ -1,0 +1,1047 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:installLocation="internalOnly" package="com.jeejen.family">
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WRITE_CONTACTS"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.READ_SMS"/>
+    <uses-permission android:name="android.permission.WRITE_SMS"/>
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+    <uses-permission android:name="android.permission.RECEIVE_SMS"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.Manifest.permission.MODIFY_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.CALL_PRIVILEGED"/>
+    <uses-permission android:name="android.permission.MODIFY_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.READ_CALL_LOG"/>
+    <uses-permission android:name="android.permission.WRITE_CALL_LOG"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.PROCESS_OUTGOING_CALLS"/>
+    <uses-permission android:name="android.permission.RESTART_PACKAGES"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.RECEIVE_WAP_PUSH"/>
+    <uses-permission android:name="android.permission.RECEIVE_MMS"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.EXPAND_STATUS_BAR"/>
+    <uses-permission android:name="android.permission.DISABLE_KEYGUARD"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.SET_PREFERRED_APPLICATIONS"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="android.permission.BROADCAST_WAP_PUSH"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION"/>
+    <uses-permission android:name="android.permission.WRITE_APN_SETTINGS"/>
+    <uses-permission android:name="com.jeejen.client.collector.Collect"/>
+    <uses-permission android:name="android.permission.DUMP"/>
+    <uses-permission android:name="com.jeejen.permission.MIUI_CONTAINER"/>
+    <uses-permission android:name="com.jeejen.freecall.permission.FREECALL"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_CONFIGURATION"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.READ_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
+    <uses-permission android:name="android.permission.READ_LOGS"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="com.jeejen.client.collector.Collect"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.RESTART_PACKAGES"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="com.jeejen.client.collector.Collect"/>
+    <uses-permission android:name="android.permission.READ_CALL_LOG"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.RECEIVE_SMS"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.FLASHLIGHT"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="com.jeejen.client.collector.Collect"/>
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+    <permission android:label="@string/read_write_jeejen_user_info" android:name="com.jeejen.permission.READ_WRITE_USER_INFO"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="getui.permission.GetuiService.com.jeejen.family"/>
+    <permission android:name="getui.permission.GetuiService.com.jeejen.family" android:protectionLevel="normal"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <application android:allowBackup="true" android:allowTaskReparenting="true" android:icon="@drawable/app_logo_1" android:label="@string/app_name_home" android:largeHeap="true" android:name="com.jeejen.home.JeejenApplication" android:supportsRtl="true" android:theme="@style/AppTheme">
+        <meta-data android:name="oem_type" android:value="GENERAL"/>
+        <meta-data android:name="android.max_aspect" android:value="2.1"/>
+        <activity android:enabled="false" android:launchMode="singleTask" android:name="com.jeejen.home.launcher.SpringboardActivity" android:screenOrientation="portrait"/>
+        <activity android:enabled="false" android:launchMode="singleTask" android:name="com.jeejen.home.launcher.SpringboardHomeActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.NoDisplay"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:exported="true" android:label="@string/launcher_settings" android:name="com.jeejen.home.launcher.LauncherDefaultSettingActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.settings" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="com.jeejen.home.launcher.DefaultSetting"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:launchMode="singleTask" android:name="com.jeejen.home.launcher.WelcomeActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="com.jeejen.home.launcher.ShoppingActivity" android:screenOrientation="portrait"/>
+        <service android:name="com.jeejen.home.launcher.services.BackgroundAudioService"/>
+        <activity android:launchMode="singleTask" android:name="com.jeejen.home.launcher.Launcher" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.HOME"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.jeejen.home.launcher.EDIT_MODE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.jeejen.home.launcher.AboutActivity" android:screenOrientation="portrait"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:icon="@drawable/app_box_logo" android:label="@string/box_app_name" android:launchMode="singleTask" android:name="com.jeejen.home.launcher.BoxActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.box" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:icon="@drawable/app_settings_logo" android:label="@string/launcher_settings" android:launchMode="singleTask" android:name="com.jeejen.home.launcher.SettingsActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.settings" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:label="@string/launcher_settings" android:name="com.jeejen.home.launcher.settings.GeneralSettingsActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.settings" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:exported="true" android:label="@string/launcher_settings" android:name="com.jeejen.home.launcher.settings.SwitchSettingsActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.settings" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="com.jeejen.home.action.ACTION_SETTING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:label="@string/launcher_settings" android:name="com.jeejen.home.launcher.ExitActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:icon="@drawable/app_helper_logo" android:label="@string/helper_app_name" android:launchMode="singleTask" android:name="com.jeejen.helper.ui.HelperActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.helper" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:icon="@drawable/app_gallery_logo" android:label="@string/app_gallery_name" android:launchMode="singleTask" android:name="com.jeejen.home.launcher.GalleryActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.gallery" android:theme="@style/theme_transparent_background" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:icon="@drawable/app_camera_logo" android:label="@string/app_camera_name" android:launchMode="singleTask" android:name="com.jeejen.home.launcher.CameraActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.camera" android:theme="@style/theme_transparent_background" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:icon="@drawable/app_music_logo" android:label="@string/app_music_name" android:launchMode="singleTask" android:name="com.jeejen.home.launcher.MusicActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.music" android:theme="@style/theme_transparent_background" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:icon="@drawable/app_calculator_logo" android:label="@string/app_calculator_name" android:launchMode="singleTask" android:name="com.jeejen.home.launcher.CalculatorActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.calculator" android:theme="@style/theme_transparent_background" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:excludeFromRecents="true" android:launchMode="singleInstance" android:name="com.jeejen.home.launcher.InternalLockScreenDummyAct" android:screenOrientation="portrait" android:theme="@android:style/Theme.Translucent"/>
+        <activity android:excludeFromRecents="true" android:exported="true" android:name="com.jeejen.contact.ui.camera.PhotoCameraActivity" android:taskAffinity="com.jeejen.family.photocamera" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="com.jeejen.home.camera.PICK_PHOTO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:exported="true" android:label="@string/launcher_settings" android:name="com.jeejen.home.launcher.SwitchLayoutActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.settings" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="com.jeejen.home.launcher.SwitchLayout"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.jeejen.home.launcher.GuideSwitchLayoutActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="com.jeejen.home.launcher.GuideSwitchLayout"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.jeejen.home.launcher.NoAuthorityActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.jeejen.home.launcher.OpenAuthorityActivity" android:screenOrientation="portrait"/>
+        <activity android:excludeFromRecents="true" android:launchMode="singleTask" android:name="com.jeejen.phone.ui.WeiHuiCallTimeActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.phone">
+            <intent-filter>
+                <action android:name="com.jeejen.home.phone.WeiHui.Fee"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:name="com.jeejen.home.launcher.AppMessageReceiver">
+            <intent-filter>
+                <action android:name="com.jeejen.home.application.message"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.home.launcher.WhiteListReceiver">
+            <intent-filter>
+                <action android:name="com.jeejen.home.app.whitelist"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.home.foundation.LauncherNotificationReceiver">
+            <intent-filter>
+                <action android:name="com.android.server.NotificationManagerService.action.has_notification"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.server.NotificationManagerService.action.cancel_notification"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.home.launcher.receiver.BugReportReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="android.action.JEEJEN_BUGREPORT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.home.launcher.receiver.GuestModeReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.PRIVACY_MODE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.jeejen.home.general.provider" android:exported="true" android:name="com.jeejen.home.foundation.LauncherProvider"/>
+        <activity android:excludeFromRecents="true" android:icon="@drawable/app_contact_logo" android:label="@string/title_activity_contact" android:launchMode="singleTask" android:name="com.jeejen.contact.ui.ContactListActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.contact" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.APP_CONTACTS"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.LIST_DEFAULT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.LIST_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.LIST_ALL_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.LIST_CONTACTS_WITH_PHONES"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.LIST_STARRED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.LIST_FREQUENT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.LIST_STREQUENT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/contact"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.FILTER_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/contact"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/person"/>
+                <data android:mimeType="vnd.android.cursor.dir/contact"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:label="@string/title_activity_contact" android:name="com.jeejen.contact.ui.ContactIndexListActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.contact" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:excludeFromRecents="true" android:exported="true" android:label="@string/title_activity_contact" android:launchMode="singleTop" android:name="com.jeejen.contact.ui.ContactActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.contact" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:excludeFromRecents="true" android:label="@string/title_activity_contact" android:name="com.jeejen.contact.ui.ContactIndexContentListActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.contact" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:excludeFromRecents="true" android:icon="@drawable/app_contact_logo" android:label="@string/title_activity_contact" android:name="com.jeejen.contact.ui.AttachPhotoActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.contact" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.ATTACH_DATA"/>
+                <data android:mimeType="image/*"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:icon="@drawable/app_contact_logo" android:label="@string/title_activity_contact" android:name="com.jeejen.contact.ui.EditContactActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.contact" android:windowSoftInputMode="stateAlwaysHidden|adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.INSERT"/>
+                <action android:name="android.intent.action.INSERT_OR_EDIT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/person"/>
+                <data android:mimeType="vnd.android.cursor.item/contact"/>
+                <data android:mimeType="vnd.android.cursor.item/raw_contact"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:icon="@drawable/app_contact_logo" android:label="@string/title_activity_contact" android:name="com.jeejen.contact.ui.ContactSelectionActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.contact" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="com.jeejen.family.GET_CONTACT_INFO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.MULTI_PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/contact"/>
+                <data android:mimeType="vnd.android.cursor.dir/phone_v2"/>
+                <data android:mimeType="vnd.android.cursor.dir/email_v2"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.MULTI_PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/contact"/>
+                <data android:mimeType="vnd.android.cursor.dir/person"/>
+                <data android:mimeType="vnd.android.cursor.dir/phone_v2"/>
+                <data android:mimeType="vnd.android.cursor.dir/phone"/>
+                <data android:mimeType="vnd.android.cursor.dir/postal-address_v2"/>
+                <data android:mimeType="vnd.android.cursor.dir/postal-address"/>
+                <data android:mimeType="vnd.android.cursor.dir/email_v2"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.GET_CONTENT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/contact"/>
+                <data android:mimeType="vnd.android.cursor.item/person"/>
+                <data android:mimeType="vnd.android.cursor.item/phone_v2"/>
+                <data android:mimeType="vnd.android.cursor.item/phone"/>
+                <data android:mimeType="vnd.android.cursor.item/postal-address_v2"/>
+                <data android:mimeType="vnd.android.cursor.item/postal-address"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.GET_MULTIPLE_PHONES"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/phone_v2"/>
+                <data android:mimeType="vnd.android.cursor.dir/phone"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:label="@string/title_activity_contact" android:name="com.jeejen.contact.ui.ContactSelectionGuideActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.contact" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:excludeFromRecents="true" android:label="@string/title_activity_contact" android:name="com.jeejen.contact.ui.camera.CameraActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.contact" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:excludeFromRecents="true" android:label="@string/title_activity_contact" android:name="com.jeejen.contact.ui.camera.CropImageActivity2" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.contact" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:excludeFromRecents="true" android:label="@string/title_activity_contact" android:name="com.jeejen.contact.ui.camera.PreviewActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.contact" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:excludeFromRecents="true" android:icon="@drawable/app_mms_logo" android:label="@string/title_activity_mms" android:launchMode="singleTask" android:name="com.jeejen.mms.ui.MmsListActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.mms" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="com.jeejen.family.action.ACTION_REPLY_MMS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:icon="@drawable/app_mms_logo" android:label="@string/title_activity_mms" android:name="com.jeejen.mms.ui.MmsConversationActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.mms" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:excludeFromRecents="true" android:icon="@drawable/app_mms_logo" android:label="@string/title_activity_mms" android:launchMode="singleTop" android:name="com.jeejen.mms.ui.MmsNewSmsActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.mms" android:windowSoftInputMode="stateAlwaysVisible|adjustResize">
+            <intent-filter>
+                <action android:name="com.jeejen.action.SEND_SMS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/mms"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android-dir/mms-sms"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android-dir/mms-sms"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <action android:name="GROUP.MMS.SENDTO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <action android:name="android.intent.action.SENDTO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="sms"/>
+                <data android:scheme="smsto"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="android.intent.action.SENDTO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="sms"/>
+                <data android:scheme="smsto"/>
+                <data android:scheme="mms"/>
+                <data android:scheme="mmsto"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.jeejen.mms.ui.SmsContentActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.mms" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:name="com.jeejen.mms.ui.MmsContentActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.mms" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:label="@string/title_activity_contact" android:name="com.jeejen.contact.ui.MmsContactSelectionActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.mms" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <receiver android:name="com.jeejen.mms.transaction.SmsReceiver" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="500">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.provider.Telephony.SMS_DELIVER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.mms.transaction.MmsReceiver">
+            <intent-filter>
+                <action android:name="android.provider.Telephony.MMS_RECEIVED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.jeejen.mms.MMS_DOWNLOADED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.contact.LauncherReceiver">
+            <intent-filter>
+                <action android:name="com.jeejen.home.launcher.STARTED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.contact.ContactMsgReceiver">
+            <intent-filter>
+                <action android:name="com.jeejen.contact.GET_MSG_UNREAD"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.home.launcher.receiver.NetworkReceiver">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.mms.transaction.PushReceiver" android:permission="android.permission.BROADCAST_WAP_PUSH">
+            <intent-filter>
+                <action android:name="android.provider.Telephony.WAP_PUSH_DELIVER"/>
+                <data android:mimeType="application/vnd.wap.mms-message"/>
+                <data android:mimeType="application/vnd.wap.sic"/>
+                <data android:mimeType="text/vnd.wap.si"/>
+                <data android:mimeType="application/vnd.wap.slc"/>
+                <data android:mimeType="text/vnd.wap.sl"/>
+                <data android:mimeType="application/vnd.wap.coc"/>
+                <data android:mimeType="text/vnd.wap.co"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.mms.transaction.OpSmsReceiver">
+            <intent-filter>
+                <action android:name="com.jeejen.mms.action.ACTION_READED_SMS"/>
+            </intent-filter>
+        </receiver>
+        <activity android:excludeFromRecents="true" android:icon="@drawable/app_phone_logo" android:label="@string/title_activity_phone" android:launchMode="singleTask" android:name="com.jeejen.phone.ui.PhoneListActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.phone" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.CALL_BUTTON"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:mimeType="vnd.android.cursor.dir/calls"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.phone.action.RECENT_CALLS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:icon="@drawable/app_phone_logo" android:label="@string/title_activity_phone" android:launchMode="singleTask" android:name="com.jeejen.phone.ui.DialActivity" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.family.phone" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.DIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.DIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:mimeType="vnd.android.cursor.item/phone"/>
+                <data android:mimeType="vnd.android.cursor.item/person"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.DIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="voicemail"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <action android:name="android.intent.action.DIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="tel"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.phone.action.TOUCH_DIALER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.jeejen.contact.general.provider" android:exported="true" android:name="com.jeejen.contact.provider.ContactProvider"/>
+        <service android:enabled="true" android:name="com.jeejen.home.launcher.services.LauncherService" android:process=":monitor"/>
+        <receiver android:name="com.jeejen.home.launcher.receiver.ScreenReceiver">
+            <intent-filter>
+                <action android:name="com.jeejen.family.action.SCREEN_ON"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.jeejen.family.action.SCREEN_OFF"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.jeejen.home.launcher.receiver.PhoneStatusReceiver">
+            <intent-filter android:priority="500">
+                <action android:name="android.intent.action.PHONE_STATE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PHONE_STATE_2"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.NEW_OUTGOING_CALL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_EJECT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_REMOVED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.jeejen.family.answer_phone"/>
+                <action android:name="com.jeejen.family.cancel_phone"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:name="com.jeejen.mms.transaction.SmsService" android:permission="android.permission.SEND_RESPOND_VIA_MESSAGE">
+            <intent-filter>
+                <action android:name="android.intent.action.RESPOND_VIA_MESSAGE"/>
+                <data android:scheme="sms"/>
+                <data android:scheme="smsto"/>
+                <data android:scheme="mms"/>
+                <data android:scheme="mmsto"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="false" android:label="test" android:name="com.jeejen.home.test.TestActivity" android:taskAffinity="com.jeejen.family.test"/>
+        <service android:enabled="true" android:label="@string/notification_accessibility_title" android:name="com.jeejen.home.launcher.services.NotificationAccessibilityService" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService"/>
+            </intent-filter>
+            <meta-data android:name="android.accessibilityservice" android:resource="@xml/accessibility_service_config"/>
+        </service>
+        <receiver android:name="com.jeejen.home.launcher.receiver.WeatherReceiver">
+            <intent-filter>
+                <action android:name="com.jeejen.weather.WEATHER_BROADCAST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:name="com.jeejen.common.foundation.tts.global.TTSGlobalService">
+            <intent-filter>
+                <action android:name="android.intent.action.jeejen.GLOBAL_TTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <receiver android:name="com.jeejen.home.launcher.receiver.InstallShortcutReceiver" android:permission="com.android.launcher.permission.INSTALL_SHORTCUT">
+            <intent-filter>
+                <action android:name="com.android.launcher.action.INSTALL_SHORTCUT"/>
+            </intent-filter>
+        </receiver>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:icon="@drawable/weather_ic_launcher" android:label="@string/weather_app_name" android:launchMode="singleTask" android:name="com.jeejen.weather.ui.MainActivity" android:process=":weather" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.weather" android:theme="@style/Weather_AppTheme"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:name="com.jeejen.weather.ui.ProvinceListActivity" android:process=":weather" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.weather" android:theme="@style/Weather_ActTheme"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:name="com.jeejen.weather.ui.SubCityListActivity" android:process=":weather" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.weather" android:theme="@style/Weather_ActTheme"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:name="com.jeejen.weather.ui.RemoveCityActiviy" android:process=":weather" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.weather" android:theme="@style/Weather_ActTheme"/>
+        <receiver android:name="com.jeejen.weather.ui.WeatherInfoReceiver" android:process=":weather">
+            <intent-filter>
+                <action android:name="com.jeejen.action.GET_WEATHER_INFO"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="true" android:name="com.baidu.location.f" android:process=":weather_remote">
+            <intent-filter>
+                <action android:name="com.baidu.location.service_v2.2"/>
+            </intent-filter>
+        </service>
+        <service android:name="com.jeejen.weather.ui.WeatherService" android:process=":weather">
+            <intent-filter>
+                <action android:name="com.jeejen.weather.action.STARTWEATHER"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="com.amap.api.v2.apikey" android:value="b1856c49e01e25095b689932f7661b3f"/>
+        <meta-data android:name="com.baidu.lbsapi.API_KEY" android:value="6utxmRvUhX6iASnDqaE9sI8p"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:icon="@drawable/store_app_logo" android:label="@string/store_app_name_for_jeejen" android:launchMode="singleTask" android:name="com.jeejen.store.ui.StoreActivity" android:process=":store" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.store" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="com.jeejen.store.APP_INFO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:name="com.jeejen.store.foundation.receiver.NetworkReceiver" android:process=":store">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.store.foundation.receiver.DownloadReceiver" android:process=":store">
+            <intent-filter>
+                <action android:name="android.intent.action.DOWNLOAD_COMPLETE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.store.foundation.receiver.AppReceiver" android:process=":store">
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_ADDED"/>
+                <action android:name="android.intent.action.PACKAGE_REMOVED"/>
+                <action android:name="android.intent.action.PACKAGE_REPLACED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="package"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="false" android:name="com.jeejen.store.foundation.wake.WakeService" android:process=":store_monitor"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|orientation" android:excludeFromRecents="true" android:icon="@drawable/ic_launcher_gallery" android:name="com.jeejen.gallery.gif.GifPlayerActivity" android:process=":gallery" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.gallery" android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|orientation" android:excludeFromRecents="true" android:icon="@drawable/icon_video" android:label="@string/albums_video" android:name="com.jeejen.gallery.ui.VideoPortalActivity" android:process=":gallery_video" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.gallery" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="com.android.camera.action.REVIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:scheme="content"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="video/mpeg4"/>
+                <data android:mimeType="video/mp4"/>
+                <data android:mimeType="video/3gp"/>
+                <data android:mimeType="video/3gpp"/>
+                <data android:mimeType="video/3gpp2"/>
+                <data android:mimeType="application/sdp"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.GET_CONTENT"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/video"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/video"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|orientation" android:excludeFromRecents="true" android:icon="@drawable/ic_launcher_gallery" android:label="@string/app_name_gallery" android:name="com.jeejen.gallery.ui.AlbumActivity" android:process=":gallery" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.gallery" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.GET_CONTENT"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <data android:mimeType="vnd.android.cursor.dir/image"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.GET_CONTENT"/>
+                <category android:name="android.intent.category.OPENABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/image"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <action android:name="com.android.camera.action.REVIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme=""/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:scheme="content"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="image/bmp"/>
+                <data android:mimeType="image/jpeg"/>
+                <data android:mimeType="image/gif"/>
+                <data android:mimeType="image/png"/>
+                <data android:mimeType="image/x-ms-bmp"/>
+                <data android:mimeType="image/vnd.wap.wbmp"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/image"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|orientation" android:excludeFromRecents="true" android:name="com.jeejen.gallery.ui.PhotoGalleryActivity" android:process=":gallery" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.gallery" android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|orientation" android:excludeFromRecents="true" android:name="com.jeejen.gallery.ui.PhotoGridActivity" android:process=":gallery" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.gallery" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|orientation" android:excludeFromRecents="true" android:icon="@drawable/icon_video" android:label="@string/movie_view_label" android:name="com.jeejen.gallery.ui.VideoActivity" android:process=":gallery_video" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.gallery" android:theme="@android:style/Theme.NoTitleBar.Fullscreen" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="rtsp"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:scheme="content"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="video/mpeg4"/>
+                <data android:mimeType="video/mpeg"/>
+                <data android:mimeType="video/mp4"/>
+                <data android:mimeType="video/3gp"/>
+                <data android:mimeType="video/3gpp"/>
+                <data android:mimeType="video/3gpp2"/>
+                <data android:mimeType="video/webm"/>
+                <data android:mimeType="video/avi"/>
+                <data android:mimeType="video/x-msvideo"/>
+                <data android:mimeType="application/sdp"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:mimeType="audio/x-mpegurl"/>
+                <data android:mimeType="audio/mpegurl"/>
+                <data android:mimeType="application/vnd.apple.mpegurl"/>
+                <data android:mimeType="application/x-mpegurl"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|orientation" android:excludeFromRecents="true" android:name="com.jeejen.gallery.test.TestActivity" android:process=":gallery" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.gallery" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|orientation" android:excludeFromRecents="true" android:icon="@drawable/ic_launcher_gallery" android:label="@string/gallery_crop_image" android:name="com.jeejen.gallery.ui.CropImageActivity" android:process=":gallery_crop" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.gallery" android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+            <intent-filter android:label="@string/gallery_crop_image">
+                <action android:name="com.android.camera.action.CROP"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:scheme="content"/>
+                <data android:scheme="file"/>
+                <data android:scheme=""/>
+                <data android:mimeType="image/*"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.ALTERNATIVE"/>
+                <category android:name="android.intent.category.SELECTED_ALTERNATIVE"/>
+            </intent-filter>
+        </activity>
+        <receiver android:name="com.jeejen.gallery.receiver.AlarmReceiver" android:process=":gallery">
+            <intent-filter>
+                <action android:name="com.jeejen.alarm.monitor"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.gallery.receiver.FamilyGalleryReceiver" android:process=":gallery">
+            <intent-filter>
+                <action android:name="com.jeejen.familygallery.ec.ALBUM_ICON_CHANGED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.jeejen.familygallery.ec.ACTION_PHOTOS_MESSAGE"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="show_first_alert" android:value="false"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/family_album_app_name" android:name="com.jeejen.familygallery.ec.ui.FamilyAlbumFristActivity" android:process=":familygallery" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.familygallery" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="com.jeejen.familygallery.ec.ALBUM_LAUNCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTask" android:name="com.jeejen.familygallery.ec.ui.AlbumListActivity" android:process=":familygallery" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.familygallery" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTask" android:name="com.jeejen.familygallery.ec.ui.FamilyAlbumActivity" android:process=":familygallery" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.familygallery" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.jeejen.familygallery.ec.ui.LocalPhotoActivity" android:process=":familygallery" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.familygallery" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.jeejen.familygallery.ec.ui.AlbumMemberActivity" android:process=":familygallery" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.familygallery" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.jeejen.familygallery.ec.ui.InviteFolkActivity" android:process=":familygallery" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.familygallery" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.jeejen.familygallery.ec.ui.PhotoManagerActivity" android:process=":familygallery" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.familygallery" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.jeejen.familygallery.ec.ui.JoinAlbumActivity" android:process=":familygallery" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.familygallery" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.jeejen.familygallery.ec.ui.CheckPhotoActivity" android:process=":familygallery" android:taskAffinity="com.jeejen.familygallery" android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.jeejen.familygallery.ec.test.ui.TestActivity" android:process=":familygallery" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.familygallery" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.jeejen.familygallery.ec.ui.InviteActivity" android:process=":familygallery" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.familygallery" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <receiver android:name="com.jeejen.familygallery.ec.receiver.UserCenterStatusReceiver" android:process=":familygallery">
+            <intent-filter>
+                <action android:name="com.jeejen.account.intent.action.USER_LOGGED_IN"/>
+                <action android:name="com.jeejen.account.intent.action.USER_INFO_CHANGED"/>
+                <action android:name="com.jeejen.account.intent.action.USER_LOGOUT"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.familygallery.ec.receiver.JeejenPushReceiver" android:process=":familygallery">
+            <meta-data android:name="sub_type" android:value="gallery"/>
+            <intent-filter>
+                <action android:name="com.jeejen.pushcenter.ACTION_PUSH_MSG"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="com.jeejen.pushcenter/gallery"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="com.jeejen.familygallery.ec.service.FamilyAlbumService" android:process=":familygallery">
+            <intent-filter>
+                <action android:name="com.jeejen.familygallery.ec.action.FAMILY_ALBUM"/>
+            </intent-filter>
+        </service>
+        <service android:name="com.jeejen.familygallery.ec.service.FamilyAlbumServiceV2" android:process=":familygallery">
+            <intent-filter>
+                <action android:name="com.jeejen.familygallery.ec.action.FAMILY_ALBUM_V2"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation" android:label="@string/app_name_account" android:name="com.jeejen.account.ui.NotLoginActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:label="@string/app_name_account" android:name="com.jeejen.account.ui.UseJeejenAccountActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="com.jeejen.account.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.jeejen.account.intent.action.USE_ACCOUNT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.jeejen.account.ui.LoginActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="com.jeejen.account.intent.action.LOGIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.jeejen.account.ui.PasswordActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.jeejen.account.ui.PhoneNumberActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.jeejen.account.ui.RegSucceedActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.jeejen.account.ui.VerifyCodeActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.jeejen.account.ui.LoggedInActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.jeejen.account.ui.FullInfoActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.jeejen.account.ui.ModifyPasswordActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.jeejen.account.ui.TestActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.jeejen.account.ui.charge.CaptureActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.jeejen.account.ui.charge.BeMemberActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="com.jeejen.account.intent.action.CHARGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.jeejen.account.ui.charge.ChargeCardDetailActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.jeejen.account.ui.charge.ChargeResultActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.jeejen.account.ui.charge.MemberServiceActivity" android:process=":account" android:screenOrientation="portrait" android:taskAffinity="com.jeejen.account" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:exported="false" android:label="test alert center" android:name="com.jeejen.alertcenter.TestAlertCenterActivity" android:process=":account" android:taskAffinity="com.jeejen.account"/>
+        <receiver android:name="com.jeejen.alertcenter.AlertReceiver" android:process=":account">
+            <intent-filter>
+                <action android:name="android.intent.action.USER_PRESENT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.jeejen.alertcenter.action.NEW_ALERT"/>
+                <action android:name="com.jeejen.alertcenter.action.DELETE_ALERT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.jeejen.account.intent.action.USER_LOGGED_IN"/>
+                <action android:name="com.jeejen.account.intent.action.USER_LOGOUT"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:name="com.jeejen.account.service.AccountService" android:process=":account">
+            <intent-filter>
+                <action android:name="com.jeejen.account.service.IUCService"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:exported="true" android:icon="@drawable/knowledge_app_logo" android:label="@string/knowledge_app_name_home" android:name="com.jeejen.knowledge.ui.WebViewActivity" android:process=":knowledge" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.knowledge">
+            <intent-filter>
+                <action android:name="com.jeejen.knowledge.ACTION_MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="show_first_alert" android:value="false"/>
+        <activity android:excludeFromRecents="true" android:exported="true" android:name="com.igexin.sdk.GActivity" android:process=":pushcenter_pushservice" android:taskAffinity="com.igexin.sdk.PushActivityTask" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:exported="false" android:name="com.igexin.sdk.PushActivity" android:process=":pushcenter_pushservice" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.pushcenter" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboard|keyboardHidden|orientation" android:excludeFromRecents="true" android:exported="false" android:name="com.igexin.getuiext.activity.GetuiExtActivity" android:process=":pushcenter_pushservice" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.pushcenter" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <receiver android:name="com.igexin.sdk.PushReceiver" android:process=":pushcenter">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+                <action android:name="android.intent.action.USER_PRESENT"/>
+                <action android:name="com.igexin.sdk.action.refreshls"/>
+                <action android:name="android.intent.action.MEDIA_MOUNTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.igexin.sdk.PushManagerReceiver" android:process=":pushcenter">
+            <intent-filter>
+                <action android:name="com.igexin.sdk.action.pushmanager"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.igexin.getuiext.service.PayloadReceiver" android:process=":pushcenter">
+            <intent-filter>
+                <action android:name="com.igexin.sdk.action.7fjUl2Z3LH6xYy7NQK4ni4"/>
+                <action android:name="com.igexin.sdk.action.WziLb0xInH7wWeTAqBvfw9"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.igexin.download.DownloadReceiver" android:process=":pushcenter">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.jeejen.push.GeTuiPushReceiver" android:process=":pushcenter_pushservice">
+            <intent-filter>
+                <action android:name="com.igexin.sdk.action.WziLb0xInH7wWeTAqBvfw9"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.jeejen.push.JeejenPushReceiver" android:process=":pushcenter">
+            <intent-filter>
+                <action android:name="com.jeejen.push.push_jeejen.ACTION_RECEIVER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.jeejen.pushcenter.ActivateReceiver" android:process=":pushcenter">
+            <intent-filter>
+                <action android:name="com.jeejen.pushcenter.ACTION_ACTIVATE_RECEIVER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.pushcenter.PackageUpReceiver" android:process=":pushcenter">
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_ADDED"/>
+                <action android:name="android.intent.action.PACKAGE_REMOVED"/>
+                <data android:scheme="package"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.jeejen.pushcenter.UCUpBootReceiver" android:process=":pushcenter">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="com.jeejen.account.intent.action.USER_LOGGED_IN"/>
+                <action android:name="com.jeejen.account.intent.action.USER_LOGOUT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:label="NotificationCenter" android:name="com.igexin.sdk.PushService" android:process=":pushcenter_pushservice"/>
+        <service android:exported="true" android:label="NotificationCenterUser" android:name="com.igexin.sdk.PushServiceUser" android:process=":pushcenter_pushservice"/>
+        <service android:name="com.igexin.getuiext.service.GetuiExtService" android:process=":pushcenter_pushservice"/>
+        <service android:name="com.igexin.download.DownloadService" android:process=":pushcenter_pushservice"/>
+        <service android:name="com.jeejen.push.JeejenPushService" android:process=":pushcenter_jj_push">
+            <intent-filter>
+                <action android:name="com.jeejen.push.ACTION_SERVICE"/>
+            </intent-filter>
+        </service>
+        <service android:name="com.jeejen.push.DaemonService" android:process=":pushcenter">
+            <intent-filter>
+                <action android:name="com.jeejen.android.ACTION_PUSH_CENTER_DAEMON_SERVICE"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="downloads.com.jeejen.family" android:name="com.igexin.download.DownloadProvider" android:process=":pushcenter_pushservice"/>
+        <meta-data android:name="PUSH_APPID" android:value="WziLb0xInH7wWeTAqBvfw9"/>
+        <meta-data android:name="PUSH_APPSECRET" android:value="6or1NnNRTv5fxBh1b1mgn6"/>
+        <meta-data android:name="PUSH_APPKEY" android:value="g5clMa2lAX9y52u7gjAjLA"/>
+        <meta-data android:name="PUSH_GROUPID" android:value=""/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.jeejen.message.center.PopupActivity" android:process=":msgcenter" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.messagecenter" android:theme="@style/PopTheme">
+            <intent-filter>
+                <action android:name="com.jeejen.message.center.ACTION_ACTIVATE_MSG_CENTER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.jeejen.message.center.ACTION_CLEAR_SENCE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:exported="true" android:name="com.jeejen.message.center.MsgListActivity" android:process=":msgcenter" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.messagecenter" android:theme="@style/AppTheme">
+            <intent-filter>
+                <action android:name="com.jeejen.message.center.ACTION_MESSAGE_LIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.jeejen.message.center.MessageActivity" android:process=":msgcenter" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.messagecenter" android:theme="@style/AppTheme">
+            <intent-filter>
+                <action android:name="com.jeejen.message.center.ACTION_SHOW_MESSAGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:name="com.jeejen.message.center.MsgReceiver" android:process=":msgcenter">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:label="@string/app_name" android:name="com.jeejen.message.business.BusinessReceiver" android:process=":msgcenter">
+            <meta-data android:name="sub_type" android:value="business"/>
+            <intent-filter>
+                <action android:name="com.jeejen.pushcenter.ACTION_PUSH_MSG"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="com.jeejen.pushcenter/business"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="com.jeejen.message.center.DaemonService" android:process=":msgcenter">
+            <intent-filter>
+                <action android:name="com.jeejen.message.center.ACTION_START_DAEMONSERVICE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.jeejen.message.center.authoriy.com.jeejen.family" android:exported="true" android:name="com.jeejen.message.center.db.MessageProvider" android:process=":msgcenter"/>
+        <meta-data android:name="UMENG_APPKEY" android:value="55bb06f4e0f55a9eb7000efd"/>
+        <meta-data android:name="UMENG_CHANNEL" android:value="Channel ID"/>
+        <service android:name="com.umeng.update.net.DownloadingService" android:process=":DownloadingService"/>
+        <activity android:name="com.umeng.update.UpdateDialogActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="locale|keyboard|keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:label="@string/activity_name" android:launchMode="singleTop" android:name="com.jeejen.lam.LamMainActivity" android:process=":lam" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="com.jeejen.family.lam" android:theme="@android:style/Theme.Black.NoTitleBar" android:windowSoftInputMode="adjustResize">
+            <intent-filter android:label="@string/launcher_name">
+                <action android:name="com.jeejen.lam.action.OPEN_APP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:exported="false" android:name="com.jeejen.lam.lite_push_proc.LamPushLiteReceiver" android:process=":lam_lam_lite_push">
+            <meta-data android:name="sub_type" android:value="lam"/>
+            <intent-filter>
+                <action android:name="com.jeejen.pushcenter.ACTION_PUSH_MSG"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.jeejen.lam.LamMainService" android:process=":lam"/>
+        <service android:exported="false" android:name="com.jeejen.lam.pack_updater_proc.LamPackUpdaterService" android:process=":lam_lam_pack_updater"/>
+        <provider android:authorities="com.jeejen.lam.general.provider" android:exported="false" android:name="com.jeejen.lam.LamMainProvider" android:process=":lam"/>
+    </application>
+</manifest>

@@ -1,0 +1,28 @@
+version: 2.12.1
+apkFileName: Jeejen.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 9
+  targetSdkVersion: 18
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 31016
+  versionName: 3.1.16.20180412.f81038e
+doNotCompress:
+- arsc
+- jpg
+- mp3
+- ogg
+- png
+- wav
+- assets/empty
+- assets/lam/packs.init/help.m.jeejen.com/help/dex.jar
+- assets/lam/packs.init/help.m.jeejen.com/help/www/gen_1/cn/lang/lang.json
+- assets/notification.policy
+- assets/service_www/index.html
+- assets/store/store_cache_policy.txt
+- assets/store/store_upgrade_filter
+- assets/store/www/astore.jeejen.com/cache_policy.txt
